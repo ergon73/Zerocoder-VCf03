@@ -20,7 +20,7 @@ runs/                 # Ответы модели
 scripts/              # Утилиты
 ├── validate_json.py  # Проверка JSON
 ├── build_artifact.py # Сборка артефакта
-└── discount_calculator.py  # (опционально) CLI-калькулятор
+└── discount_calculator.py  # CLI-калькулятор
 
 artifact/             # Финальный артефакт
 └── README.md         # Инструкция для пользователя
@@ -81,6 +81,15 @@ python scripts/build_artifact.py
 python scripts/discount_calculator.py --price 1200 --discount 15 --promo 100
 ```
 
+Пример вывода:
+```
+Initial price: 1200.0 RUB
+Discount: 15.0%
+Promo code: -100.0 RUB
+------------------------------
+Final price: 920.0 RUB
+```
+
 ## Выводы
 
 Применение структуры промпта (роль → контекст → задача → формат) и техники few-shot привело к:
@@ -90,7 +99,7 @@ python scripts/discount_calculator.py --price 1200 --discount 15 --promo 100
 
 ---
 
-**Автор:** [Твоё имя]  
-**Курс:** Вайб-кодинг (VPf03 — Промпт-инжиниринг)  
-**Дата:** [Дата сдачи]
+**Автор:** Белянин Георгий  
+**Курс:** Профессия вайб-кодер  
+**Дата:** 09.11.2025
 
