@@ -2,4 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 *.swp
+START_HERE.md
+QUICKSTART.md
+PROJECT_SUMMARY.md
+human-readme.md
+genai-readme.md
 
